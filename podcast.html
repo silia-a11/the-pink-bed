@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Podcast | THE PINK BED</title>
+
+    <style>
+
+        /* STILE GENERALE */
+
+        body {
+            background-color: #FFBCD9;
+            color: #2E0600;
+            font-family: "Times New Roman", serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 45px 20px 25px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            text-align: center;
+            padding: 18px 8px;
+            background-color: #FFF7FB;
+            border-top: 1px solid #2E0600;
+            border-bottom: 1px solid #2E0600;
+        }
+
+        nav a {
+            color: #2E0600;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 14px;
+        }
+
+        nav a:visited {
+            color: #2E0600;
+        }
+
+        nav a:hover {
+            color: #FF5F9E;
+            text-decoration: none;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        /* INTRODUZIONE */
+
+        .hero {
+            background-color: #2E0600;
+            color: #FFBCD9;
+            text-align: center;
+            padding: 65px 25px;
+            margin: 25px 0;
+            border-radius: 12px;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            font-weight: normal;
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        /* EPISODI */
+
+        .episode {
+            background-color: #FFF7FB;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        .episode-number {
+            color: #FF5F9E;
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .episode h2 {
+            color: #2E0600;
+            font-size: 27px;
+            font-weight: normal;
+        }
+
+        .date {
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .release-date {
+            font-size: 15px;
+            color: #2E0600;
+        }
+
+        /* COPERTINA CLICCABILE */
+
+        .episode-cover {
+            margin: 25px auto 0;
+            max-width: 650px;
+        }
+
+        .episode-cover a {
+            display: block;
+            text-decoration: none;
+        }
+
+        .episode-cover img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 4px;
+            transition: opacity 0.3s ease;
+        }
+
+        .episode-cover a:hover img {
+            opacity: 0.8;
+        }
+
+        /* PULSANTE HOME */
+
+        .back-button {
+            display: inline-block;
+            background-color: #2E0600;
+            color: #FFF7FB;
+            padding: 12px 25px;
+            margin-top: 20px;
+            text-decoration: none;
+            letter-spacing: 2px;
+        }
+
+        .back-button:visited {
+            color: #FFF7FB;
+        }
+
+        .back-button:hover {
+            background-color: #FF5F9E;
+            color: #FFF7FB;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #FFBCD9;
+            color: #FFF7FB;
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+        }
+
+        /* VERSIONE MOBILE */
+
+        @media (max-width: 650px) {
+
+            .hero h2 {
+                font-size: 32px;
+            }
+
+            .episode {
+                padding: 22px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>THE PINK BED</h1>
+        <p>A LITTLE JOURNAL FOR US</p>
+    </header>
+
+    <nav>
+        <a href="discover.html">DISCOVER MORE</a>
+        <a href="stream.html">STREAM OF CONSCIOUSNESS</a>
+    </nav>
+
+    <main>
+
+        <!-- INTRODUZIONE -->
+
+        <section class="hero">
+
+            <p class="date">THE DIVAS' PODCAST</p>
+
+            <h2>Our Podcast</h2>
+
+            <p>
+                Two voices, endless conversations and absolutely no filter.
+            </p>
+
+        </section>
+
+        <!-- EPISODIO 01 -->
+
+        <section class="episode">
+
+            <p class="episode-number">EPISODE 01</p>
+
+            <h2>Episode Title</h2>
+
+            <p class="date">RELEASE DATE</p>
+
+            <p class="release-date">
+                DD / MM / YYYY
+            </p>
+
+            <div class="episode-cover">
+
+                <a href="INCOLLA-QUI-IL-LINK-DEL-VIDEO-01"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img
+                        src="images/episode1.jpeg"
+                        alt="Episode 01 Cover">
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- EPISODIO 02 -->
+
+        <section class="episode">
+
+            <p class="episode-number">EPISODE 02</p>
+
+            <h2>Episode Title</h2>
+
+            <p class="date">RELEASE DATE</p>
+
+            <p class="release-date">
+                DD / MM / YYYY
+            </p>
+
+            <div class="episode-cover">
+
+                <a href="INCOLLA-QUI-IL-LINK-DEL-VIDEO-02"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img
+                        src="images/episode2.jpeg"
+                        alt="Episode 02 Cover">
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- PULSANTE HOME -->
+
+        <a href="index.html" class="back-button">
+            BACK TO HOME
+        </a>
+
+    </main>
+
+    <footer>
+        © 2027 THE PINK BED - All rights reserved
+    </footer>
+
+</body>
+</html>
